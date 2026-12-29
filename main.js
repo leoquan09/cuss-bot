@@ -64,7 +64,6 @@ const wordWeights = {
   '5ara': 3, sha5et: 3, sha5a: 3, sha5: 3, shakheit: 3, sharmouta: 3, tabban: 3,
   tiiz: 3, '7mar': 3, khanzeer: 3, khanzir: 3, '6anzeer': 3, '6anzir': 3, '9inan': 3, '9nan': 3,
 
-  // --- 5 Points: Heavy Profanity & Variants ---
   fuck: 5, fuuck: 5, fxck: 5, fck: 5, fack: 5, fk: 5, fucking: 5, frucking: 5,
   motherfucker: 5, fockin: 5, fucker: 5, fuckers: 5, fuckin: 5, fxckin: 5,
   fuxk: 5, fuxkin: 5, fucked: 5, fuckity: 5, fucky: 5, mf: 5, fucc: 5, fucl: 5,
